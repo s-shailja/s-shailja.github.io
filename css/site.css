@@ -25,7 +25,16 @@ li { margin-bottom: 13px; }
 ul, ol { padding-left: 25px; }
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 45px; align-items: start; }
 .portrait { width: 230px; height: auto; border-radius: 4px; }
-.about-portrait { float: right; width: 230px; margin: 0 0 24px 45px; border-radius: 4px; }
+.about-profile { float: right; width: 230px; margin: 0 0 24px 45px; text-align: center; }
+.about-profile .about-portrait { display: block; width: 100%; margin: 0; border-radius: 4px; }
+.about-profile h1 { font-size: 22px; margin: 12px 0 5px; }
+.about-profile .eyebrow { font-size: 12px; font-weight: 500; line-height: 1.55; letter-spacing: .02em; text-transform: none; margin: 0; }
+.profile-links { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 12px; }
+.profile-links a { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; text-decoration: none; }
+.profile-links img { display: block; width: 28px; height: 28px; object-fit: contain; }
+.profile-links .stanford-icon { width: 44px; height: 44px; }
+.profile-links a:hover { opacity: .75; }
+.publication-links { justify-content: flex-start; margin: 0 0 24px; }
 .about-page::after { content: ""; display: block; clear: both; }
 .about-page h2 { clear: both; }
 .education-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 40px; list-style: none; margin: 25px 0; padding: 0; }
@@ -72,7 +81,7 @@ blockquote { border-left: 3px solid var(--line); padding-left: 22px; color: var(
   nav ul { gap: 8px 17px; }
   .intro { grid-template-columns: 1fr; gap: 20px; }
   .portrait { width: 175px; grid-row: 1; }
-  .about-portrait { float: none; display: block; width: 175px; margin: 0 0 24px; }
+  .about-profile { float: none; width: 175px; margin: 0 auto 24px; }
   .site-footer { grid-template-columns: 1fr; }
   th, td { padding: 10px 6px; overflow-wrap: anywhere; }
 }

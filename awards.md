@@ -34,7 +34,7 @@ permalink: /awards.html
 - NSF iREDEFINE ECE Fellow, ECE Department Heads Association Annual Conference. [UCSB Convergence](https://engineering.ucsb.edu/sites/default/files/NEWS_BRIEFS.pdf#page=3).
 - Highest-ranked paper, CDMRI Workshop at MICCAI, for *ReTrace: Topological insight to evaluation of white matter tractography using Reeb graphs*.
 
-## Earlier recognition and travel support
+## Earlier recognitions and travel support
 
 - Travel awards: ISMRM 2025; MICCAI 2022, 2023, and 2025; IPAM workshops in 2022 and 2024; ECEDHA iREDEFINE workshop 2023; and NeurIPS 2021.
 - UC President's Work-Study Award, academic year 2019–2020.

@@ -1,10 +1,17 @@
 # Publications
 
-[Google Scholar](https://scholar.google.com/citations?user=c8I8p5gAAAAJ&hl=en) · [Download CV]({{ '/CV.pdf' | relative_url }})
+<div class="profile-links publication-links">
+  <a href="https://scholar.google.com/citations?user=c8I8p5gAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar">
+    <img src="{{ '/assets/icons/google-scholar.svg' | relative_url }}" alt="" width="28" height="28">
+  </a>
+  <a href="{{ '/CV.pdf' | relative_url }}" download="Shailja-CV.pdf" aria-label="Download CV" title="Download CV">
+    <img src="{{ '/assets/icons/cv.svg' | relative_url }}" alt="" width="28" height="28">
+  </a>
+</div>
 
 ## Manuscripts under review
 
-1. **Shailja S**, Lyu D, Chau Loo Kung G, Mortazavi L, Dai E, Zeineh MM, Buch VP, Deisseroth K, Parvizi J, McNab JA. Diffusion MRI Tractography Predicts Electrophysiological Connectivity and Explains Spectral Signatures of Evoked Potentials in the Human Brain. 2026. *Neuron*, under review. [CellPress Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7467302).
+1. **Shailja S**, Lyu D, Chau Loo Kung G, Mortazavi L, Dai E, Zeineh MM, Buch VP, Deisseroth K, Parvizi J, McNab JA. Diffusion MRI Tractography Predicts Electrophysiological Connectivity and Explains Spectral Signatures of Evoked Potentials in the Human Brain. 2026. *Neuron*, under review. [Cell Press Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7467302).
 2. Dai E, Zhou X, **Shailja S**, Schneider MK, Millar MA, Zeineh M, Westin CF, McNab JA. Developing an SNR-efficient tensor-valued diffusion encoding protocol for studying brain microstructural changes in neurodegeneration. 2026. *Imaging Neuroscience*, under review. [Preprint](https://www.medrxiv.org/content/10.64898/2026.09.16.26363267v1).
 
 ## Journal articles
@@ -33,6 +40,6 @@
 - **Shailja S**, et al. Can tractography predict electrophysiological connectivity? ISMRM & ISMRT Annual Meeting & Exhibition, Hawai‘i, USA, May 2025. [Abstract](https://archive.ismrm.org/2025/1432.html).
 - **Shailja S**, et al. Can tractography predict electrophysiological connectivity? ISMRM Workshop on 40 Years of Diffusion: Past, Present & Future Perspective, Kyoto, Japan, February 2025. [Workshop program (PDF)](https://www.ismrm.org/workshops/2025/Diffusion40/ISMRM_2025_Diffusion40_Program.pdf#page=19).
 
-## Patent application
+## Patents
 
 Prediction of Electrophysiological Connectivity in the Human Brain Based on Non-invasive Diffusion MRI Tractography. Shailja S, McNab JA, Parvizi J, Buch VP, Deisseroth K. US patent application filed May 7, 2026. [Stanford technology overview](https://techfinder.stanford.edu/technology/non-invasive-brain-connectivity-mapping-guide-precision-neurosurgery).
