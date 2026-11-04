@@ -1,0 +1,40 @@
+#!/bin/bash
+set -euo pipefail
+
+project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+preview_dir="$project_dir/.local-preview"
+mkdir -p "$preview_dir"
+
+export GEM_HOME="$preview_dir/gems"
+export GEM_PATH="$GEM_HOME"
+export GEM_SPEC_CACHE="$preview_dir/gem-cache"
+export BUNDLE_USER_HOME="$preview_dir/bundle-user"
+export BUNDLE_APP_CONFIG="$preview_dir/bundle-config"
+export BUNDLE_GEMFILE="$preview_dir/Gemfile"
+
+if [[ ! -f "$BUNDLE_GEMFILE" ]]; then
+  cat > "$BUNDLE_GEMFILE" <<'GEMFILE'
+source 'https://rubygems.org'
+gem 'jekyll', '3.9.5'
+gem 'kramdown-parser-gfm', '~> 1.1'
+gem 'ffi', '1.15.5'
+gem 'i18n', '~> 1.12.0'
+gem 'public_suffix', '~> 4.0'
+GEMFILE
+fi
+
+bundle_script="$GEM_HOME/gems/bundler-2.4.22/exe/bundle"
+if [[ ! -f "$bundle_script" ]]; then
+  gem install bundler -v 2.4.22 --no-document
+fi
+
+if ! ruby "$bundle_script" check > /dev/null 2>&1; then
+  ruby "$bundle_script" install --quiet
+fi
+
+exec ruby "$bundle_script" exec jekyll serve \
+  --source "$project_dir" \
+  --destination "$preview_dir/site" \
+  --baseurl "" \
+  --host 127.0.0.1 \
+  --port 4000

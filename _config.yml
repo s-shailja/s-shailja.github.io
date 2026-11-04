@@ -1,0 +1,46 @@
+title: Shailja
+author: S. Shailja
+description: "Computational neuroscience, topological connectomics, and biomedical image analysis. S. Shailja is a Wu Tsai Postdoctoral Fellow at Stanford University."
+url: "https://s-shailja.github.io"
+baseurl: ""
+
+markdown: kramdown
+
+tracking_id: #
+
+sass:
+    style: compressed
+    sass_dir: _sass
+
+exclude:
+  - shailja.github.io
+  - "**/*~"
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - main.tex
+  - main.pdf
+  - "DSCN0282.JPG"
+  - "IMG_20190711_155710 (1).jpg"
+  - "IMG_20190711_160205.jpg"
+  - "IMG_20190711_165331.jpg"
+  - "IMG_20190711_173210.jpg"
+  - "IMG_20190711_180834.jpg"
+  - "IMG_20190711_182601.jpg"
+  - "IMG_20190711_193541.jpg"
+  - "IMG_20190711_201840.jpg"
+  - "IMG_20190711_204552.jpg"
+  - "IMG_20190711_212655.jpg"
+  - "IMG_2194.jpg"
+  - "IMG_2200.jpg"
+  - "IMG_2208.jpg"
+  - "IMG_2225.jpg"
+  - "IMG_2229.jpg"
+  - "IMG_2271.jpg"
+  - "IMG_2745.jpg"
+  - "The Original Tour - 27th April 2019 Map MR.jpg.gif"
+  - "deathvalley.md"
+  - "fireworks.jpg"
+  - "london.md"
+  - "welcome.md"

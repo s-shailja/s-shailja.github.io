@@ -1,0 +1,18 @@
+- name: About
+  link: /
+- name: Research
+  link: /research.html
+- name: Publications
+  link: /publications.html
+- name: Teaching & Mentoring
+  link: /teachingPortfolio.html
+- name: Awards
+  link: /awards.html
+- name: Service & Talks
+  link: /service.html
+- name: News
+  link: /news.html
+- name: CV
+  link: /CV.pdf
+- name: Contact
+  link: /contact.html

@@ -1,0 +1,9 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+.local-preview/
+/shailja.github.io/
+/main.tex
+/main.pdf
+*~
